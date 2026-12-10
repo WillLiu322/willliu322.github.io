@@ -55,6 +55,7 @@ a:focus-visible {
 h1,
 h2,
 h3,
+h4,
 p {
   margin: 0;
 }
@@ -300,6 +301,11 @@ svg {
   line-height: 1.5;
   font-weight: 600;
 }
+.entry-heading h4 {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
 .entry-heading > span {
   font-size: 0.875rem;
   color: #6b7883;
@@ -308,6 +314,15 @@ svg {
   color: #65727e;
   font-size: 0.9375rem;
   margin-top: 0.1rem;
+}
+.research-projects {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 0.7rem;
+}
+.project-description {
+  font-size: 0.9375rem;
+  margin-top: 0.2rem;
 }
 .education + .education {
   margin-top: 1rem;
