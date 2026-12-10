@@ -68,15 +68,23 @@ export default function Home() {
                 Wei Liu <span lang="zh-CN">刘威</span>
               </h1>
               <p>
-                I am a Research Assistant at{' '}
+                I expect to begin a PhD in Artificial Intelligence at{' '}
                 <a
                   href="https://www.hkust-gz.edu.cn/"
                   target="_blank"
                   rel="noreferrer"
                 >
                   The Hong Kong University of Science and Technology (Guangzhou)
+                </a>{' '}
+                in January 2027 under the supervision of{' '}
+                <a
+                  href="https://junweiliang.me/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Prof. Junwei Liang
                 </a>
-                , where I have been working since August 2026.
+                . I have been a Research Assistant there since August 2026.
               </p>
               <p>
                 I received my master’s degree in Control Engineering from{' '}
@@ -190,6 +198,15 @@ export default function Home() {
           </section>
           <section id="education">
             <h2>Education</h2>
+            <article className="education">
+              <div className="entry-heading">
+                <h3>HKUST (Guangzhou)</h3>
+                <span>Expected start: Jan 2027</span>
+              </div>
+              <p>
+                PhD in Artificial Intelligence, advised by Prof. Junwei Liang
+              </p>
+            </article>
             <article className="education">
               <div className="entry-heading">
                 <h3>Northeastern University</h3>
