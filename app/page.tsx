@@ -84,9 +84,7 @@ export default function Home() {
                 >
                   Prof. Junwei Liang
                 </a>
-                . I have been a research assistant there since August 2026,
-                working on visual perception and whole-body control for humanoid
-                tennis.
+                . I have been a research assistant there since August 2026.
               </p>
               <p>
                 I received my master’s degree in Control Engineering from{' '}
@@ -121,49 +119,23 @@ export default function Home() {
             <h2>Research Experience</h2>
             <article className="experience">
               <div className="entry-heading">
-                <h3>HKUST (Guangzhou)</h3>
+                <h3>HKUST(GZ)</h3>
               </div>
               <p className="entry-role">Research Assistant since August 2026</p>
               <div className="research-projects">
-                <div>
-                  <div className="entry-heading">
-                    <h4>
-                      Visual Perception and Whole-Body Control for Humanoid
-                      Tennis
-                    </h4>
-                    <span>Aug 2026–Present</span>
-                  </div>
-                  <p className="project-description">
-                    Calibrated the timing of two unsynchronized global-shutter
-                    RGB cameras and used asynchronous dynamics filtering to
-                    estimate the ball’s 3D position and velocity in real time.
-                    Integrated FAST-LIO2 LiDAR localization and the ATHLETE
-                    whole-body control policy on a Unitree G1 to achieve
-                    consecutive hits without motion capture.
-                  </p>
+                <div className="entry-heading">
+                  <h4>
+                    Visual Perception and Whole-Body Control for Humanoid Tennis
+                  </h4>
+                  <span>Aug 2026–Present</span>
                 </div>
-                <div>
-                  <div className="entry-heading">
-                    <h4>Autonomous Elevator Button Pressing</h4>
-                    <span>Dec 2025–Jan 2026</span>
-                  </div>
-                  <p className="project-description">
-                    Used semantic segmentation and depth data to locate elevator
-                    buttons in 3D and press them autonomously with a Piper robot
-                    arm.
-                  </p>
+                <div className="entry-heading">
+                  <h4>Autonomous Elevator Button Pressing</h4>
+                  <span>Dec 2025–Jan 2026</span>
                 </div>
-                <div>
-                  <div className="entry-heading">
-                    <h4>Safety Control for Stochastic Systems</h4>
-                    <span>Sep–Nov 2025</span>
-                  </div>
-                  <p className="project-description">
-                    Derived control barrier function constraints for stochastic
-                    systems with Markov-jump input delays and incorporated them
-                    into the control law to keep the system within a prescribed
-                    safe set across modes.
-                  </p>
+                <div className="entry-heading">
+                  <h4>Safety Control for Stochastic Systems</h4>
+                  <span>Sep–Nov 2025</span>
                 </div>
               </div>
             </article>
@@ -174,33 +146,11 @@ export default function Home() {
               </div>
               <p className="entry-role">Research Assistant</p>
             </article>
-            <article className="experience">
-              <div className="entry-heading">
-                <h3>Northeastern University</h3>
-                <span>Sep 2023–Jun 2026</span>
-              </div>
-              <p className="entry-role">Master’s Research</p>
-              <div className="research-projects">
-                <div>
-                  <div className="entry-heading">
-                    <h4>
-                      Prescribed Performance Control of Connected Vehicle
-                      Platoons
-                    </h4>
-                  </div>
-                  <p className="project-description">
-                    Designed adaptive spacing controllers for actuator dead
-                    zones and saturation. Built a three-robot ROS 1 testbed and
-                    compared controllers under different saturation limits.
-                  </p>
-                </div>
-              </div>
-            </article>
           </section>
           <section id="publications">
             <div className="heading-row">
               <h2>Publications</h2>
-              <span>5 journal articles · 1 conference paper</span>
+              <span>{publications.length} journal articles</span>
             </div>
             <div className="papers">
               {publications.map((paper) => (
@@ -244,17 +194,6 @@ export default function Home() {
                       >
                         Paper <ArrowUpRight size={13} aria-hidden="true" />
                       </a>
-                      {paper.note && (
-                        <span
-                          className={
-                            paper.note.includes('finalist')
-                              ? 'paper-note award-note'
-                              : 'paper-note'
-                          }
-                        >
-                          {paper.note}
-                        </span>
-                      )}
                     </div>
                   </div>
                 </article>
@@ -265,7 +204,7 @@ export default function Home() {
             <h2>Education</h2>
             <article className="education">
               <div className="entry-heading">
-                <h3>HKUST (Guangzhou)</h3>
+                <h3>HKUST(GZ)</h3>
                 <span>Expected start: Jan 2027</span>
               </div>
               <p>
